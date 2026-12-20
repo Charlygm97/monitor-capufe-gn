@@ -3224,3 +3224,9 @@
 [2026-12-20 02:25:24] No se detectaron eventos nuevos relevantes en esta corrida.
 [2026-12-20 02:25:25] === Corrida finalizada ===
 
+[2026-12-20 08:34:55] === Iniciando corrida de monitoreo ===
+[2026-12-20 08:34:55] @CAPUFE: 101 tweets obtenidos
+[2026-12-20 08:34:56] @GN_Carreteras: 100 tweets obtenidos
+[2026-12-20 08:34:56] No se detectaron eventos nuevos relevantes en esta corrida.
+[2026-12-20 08:34:56] === Corrida finalizada ===
+
