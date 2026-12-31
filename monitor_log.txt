@@ -3562,3 +3562,11 @@
 [2026-12-31 03:53:39] No se detectaron eventos nuevos relevantes en esta corrida.
 [2026-12-31 03:53:39] === Corrida finalizada ===
 
+[2026-12-31 11:55:25] === Iniciando corrida de monitoreo ===
+[2026-12-31 11:55:25] [ERROR] No se pudo contactar el endpoint para @CAPUFE: 429 Client Error: Too Many Requests for url: https://syndication.twitter.com/srv/timeline-profile/screen-name/CAPUFE
+[2026-12-31 11:55:25] @CAPUFE: 0 tweets obtenidos
+[2026-12-31 11:55:25] [ERROR] No se pudo contactar el endpoint para @GN_Carreteras: 429 Client Error: Too Many Requests for url: https://syndication.twitter.com/srv/timeline-profile/screen-name/GN_Carreteras
+[2026-12-31 11:55:25] @GN_Carreteras: 0 tweets obtenidos
+[2026-12-31 11:55:25] No se detectaron eventos nuevos relevantes en esta corrida.
+[2026-12-31 11:55:25] === Corrida finalizada ===
+
