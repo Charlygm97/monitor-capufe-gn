@@ -3626,3 +3626,9 @@
 [2027-01-02 09:53:26] No se detectaron eventos nuevos relevantes en esta corrida.
 [2027-01-02 09:53:26] === Corrida finalizada ===
 
+[2027-01-02 16:45:13] === Iniciando corrida de monitoreo ===
+[2027-01-02 16:45:14] @CAPUFE: 101 tweets obtenidos
+[2027-01-02 16:45:14] @GN_Carreteras: 100 tweets obtenidos
+[2027-01-02 16:45:14] No se detectaron eventos nuevos relevantes en esta corrida.
+[2027-01-02 16:45:14] === Corrida finalizada ===
+
